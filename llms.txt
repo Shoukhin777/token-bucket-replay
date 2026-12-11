@@ -1,0 +1,28 @@
+# Token Bucket Replay
+
+> Model how a token-bucket traffic policer admits or rejects bursts using exact integer accounting.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Timestamped byte events, rate and burst capacity
+- Outputs: Admission decisions and token-bucket replay
+- Example: `python tool.py traffic.json`
+- Limitations: Offline policing model, not actual packet shaping or router configuration.
+- Topics: networking, python, rate-limiting, simulation, traffic-shaping, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.

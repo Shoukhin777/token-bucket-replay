@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "token-bucket-replay",
+  "title": "Token Bucket Replay",
+  "summary": "Model how a token-bucket traffic policer admits or rejects bursts using exact integer accounting.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py traffic.json",
+    "inputs": "Timestamped byte events, rate and burst capacity",
+    "outputs": "Admission decisions and token-bucket replay",
+    "documentation": "README.md",
+    "limitations": "Offline policing model, not actual packet shaping or router configuration."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "networking",
+    "python",
+    "rate-limiting",
+    "simulation",
+    "traffic-shaping",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Networking",
+    "#Python",
+    "#RateLimiting",
+    "#Simulation",
+    "#TrafficShaping",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Model how a token-bucket traffic policer admits or rejects bursts using exact integer accounting. Inputs: Timestamped byte events, rate and burst capacity. Outputs: Admission decisions and token-bucket replay. Limits: Offline policing model, not actual packet shaping or router configuration.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}
